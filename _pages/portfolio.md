@@ -8,8 +8,8 @@ author_profile: true
 ## Autonomous Racecar Development
 6.4200 Robotics: Science & Systems, Spring 2026
 
-![/images/lab_6_rviz_1.gif](/images/lab_6_rviz_1.gif)
-<!-- ![/images/final_challenge.gif](/images/final_challenge.gif) -->
+<!-- ![/images/lab_6_rviz_1.gif](/images/lab_6_rviz_1.gif) -->
+![/images/final_challenge.gif](/images/final_challenge.gif)
 
 Over the course of the semester, I designed, developed, and implemented fundamental algorithms for autonomous vehicles, including PID control for wall following, visual servoing and recognizing objects, localization, and path planning. The final challenge involved working as a team of 5 to have our racecar complete a lap around a track as fast as possible and autonomously navigating many obstacles set up in a basement hallway.
 
